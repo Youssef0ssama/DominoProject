@@ -1,0 +1,55 @@
+﻿using System;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using DominoShared;
+
+namespace DominoClient
+{
+    public partial class Form1 : Form
+    {
+        private readonly NetworkClient _client = new();
+
+        public Form1()
+        {
+            InitializeComponent();
+            Shown += Form1_Shown;
+            FormClosing += Form1_FormClosing;
+        }
+
+        private async void Form1_Shown(object? sender, EventArgs e)
+        {
+            try
+            {
+                await _client.ConnectAsync();
+                _client.LobbyStateReceived += Client_LobbyStateReceived;
+                await _client.SendAsync(MessageType.LoginRequest, new LoginRequestDto("Player" + new Random().Next(1000)));
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Failed to connect: " + ex.Message);
+            }
+        }
+
+        private void Client_LobbyStateReceived(LobbyStateDto dto)
+        {
+            if (InvokeRequired)
+            {
+                BeginInvoke(new Action(() => Client_LobbyStateReceived(dto)));
+                return;
+            }
+
+            // Update UI programmatically (no drag-and-drop)
+            var roomsText = "Rooms:\r\n";
+            foreach (var r in dto.Rooms)
+            {
+                roomsText += $"{r.Name} - {r.Players.Length}/{r.MaxPlayers} (Owner: {r.OwnerName})\r\n";
+            }
+            MessageBox.Show(roomsText, "Lobby");
+        }
+
+        private void Form1_FormClosing(object? sender, FormClosingEventArgs e)
+        {
+            // TODO: cleanup
+        }
+    }
+}

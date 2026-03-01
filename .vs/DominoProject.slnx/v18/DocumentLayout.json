@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{237F8537-D221-4C73-9AC0-CA4E52C84332}|DominoShared\\DominoShared.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoshared\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{237F8537-D221-4C73-9AC0-CA4E52C84332}|DominoShared\\DominoShared.csproj|solutionrelative:dominoshared\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|solutionrelative:dominoserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|solutionrelative:dominoserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoserver\\clientwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|solutionrelative:dominoserver\\clientwrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|solutionrelative:dominoclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoclient\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|solutionrelative:dominoclient\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoclient\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|solutionrelative:dominoclient\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoclient\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D147448-0754-4A3C-860A-9073808FC665}|DominoClient\\DominoClient.csproj|solutionrelative:dominoclient\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|d:\\youssef\\iti\\c#\\labs\\final project\\dominoproject\\dominoserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7AC100-3D67-4E6A-9899-6FC56B346140}|DominoServer\\DominoServer.csproj|solutionrelative:dominoserver\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\Program.cs",
+              "RelativeDocumentMoniker": "DominoClient\\Program.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\Program.cs",
+              "RelativeToolTip": "DominoClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:24:11.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientWrapper.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ClientWrapper.cs",
+              "RelativeDocumentMoniker": "DominoServer\\ClientWrapper.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ClientWrapper.cs",
+              "RelativeToolTip": "DominoServer\\ClientWrapper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:21:13.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\Program.cs",
+              "RelativeDocumentMoniker": "DominoServer\\Program.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\Program.cs",
+              "RelativeToolTip": "DominoServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:16:27.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ServerForm.cs",
+              "RelativeDocumentMoniker": "DominoServer\\ServerForm.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ServerForm.cs",
+              "RelativeToolTip": "DominoServer\\ServerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:22:03.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoShared\\Models.cs",
+              "RelativeDocumentMoniker": "DominoShared\\Models.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoShared\\Models.cs",
+              "RelativeToolTip": "DominoShared\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:20:02.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "DominoClient\\ClientForm.Designer.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.Designer.cs",
+              "RelativeToolTip": "DominoClient\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:50:57.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.cs",
+              "RelativeDocumentMoniker": "DominoClient\\ClientForm.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.cs",
+              "RelativeToolTip": "DominoClient\\ClientForm.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAowAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:23:30.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.cs",
+              "RelativeDocumentMoniker": "DominoClient\\ClientForm.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoClient\\ClientForm.cs [Design]",
+              "RelativeToolTip": "DominoClient\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:23:28.433Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServerForm.cs [Design]",
+              "DocumentMoniker": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ServerForm.cs",
+              "RelativeDocumentMoniker": "DominoServer\\ServerForm.cs",
+              "ToolTip": "D:\\youssef\\ITI\\C#\\labs\\final project\\DominoProject\\DominoServer\\ServerForm.cs [Design]",
+              "RelativeToolTip": "DominoServer\\ServerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:21:59.901Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

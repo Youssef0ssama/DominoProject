@@ -1,0 +1,12 @@
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\bin\Debug\net10.0\DominoShared.deps.json
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\bin\Debug\net10.0\DominoShared.dll
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\bin\Debug\net10.0\DominoShared.pdb
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.GeneratedMSBuildEditorConfig.editorconfig
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.AssemblyInfoInputs.cache
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.AssemblyInfo.cs
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.csproj.CoreCompileInputs.cache
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.sourcelink.json
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.dll
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\refint\DominoShared.dll
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\DominoShared.pdb
+D:\youssef\ITI\C#\labs\final project\DominoProject\DominoShared\obj\Debug\net10.0\ref\DominoShared.dll
